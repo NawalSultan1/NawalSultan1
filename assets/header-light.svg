@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-labelledby="title desc">
+  <title id="title">Nawal Sultan</title>
+  <desc id="desc">Kubernetes, system design, MLOps and chess. A knight's route across a chessboard, drawn like a dataflow trace.</desc>
+  <style>
+    .card{fill:#ffffff;stroke:#d0d7de}
+    .ink{fill:#1f2328}
+    .muted{fill:#59636e}
+    .gold{fill:#9a6700}
+    .sq{fill:#eaeef2}
+    .halo{stop-color:#9a6700}
+    .trace{fill:none;stroke:#9a6700;stroke-linejoin:round;stroke-linecap:round}
+    .rule{stroke:#9a6700;stroke-width:1.5}
+    text{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","Noto Sans",Helvetica,Arial,sans-serif}
+    .serif{font-family:Georgia,"Times New Roman","DejaVu Serif",serif}
+    .mono{font-family:ui-monospace,SFMono-Regular,"SF Mono",Menlo,Consolas,"Liberation Mono",monospace}
+    .glyph{font-family:"Segoe UI Symbol","Apple Symbols","DejaVu Sans","Noto Sans Symbols 2",serif}
+    /* one 36px packet per 420px loop = seamless */
+    .flow{stroke-dasharray:36 384;animation:flow 5s linear infinite}
+    @keyframes flow{to{stroke-dashoffset:-420}}
+    .ping{transform-box:fill-box;transform-origin:center;animation:ping 2.5s ease-out infinite}
+    @keyframes ping{from{transform:scale(1);opacity:.8}to{transform:scale(3.5);opacity:0}}
+    @media (prefers-reduced-motion:reduce){.flow,.ping{animation:none}}
+  </style>
+  <defs>
+    <!-- a1 (bottom-left) is a dark square, as on a real board -->
+    <pattern id="board" width="56" height="56" x="900" y="38" patternUnits="userSpaceOnUse">
+      <rect class="sq" x="28" width="28" height="28"/>
+      <rect class="sq" y="28" width="28" height="28"/>
+    </pattern>
+    <radialGradient id="fade" cx="1012" cy="150" r="190" gradientUnits="userSpaceOnUse">
+      <stop offset=".35" stop-color="#fff"/>
+      <stop offset="1" stop-color="#000"/>
+    </radialGradient>
+    <mask id="dissolve"><rect width="1200" height="300" fill="url(#fade)"/></mask>
+    <radialGradient id="glow" cx="1012" cy="150" r="260" gradientUnits="userSpaceOnUse">
+      <stop class="halo" offset="0" stop-opacity=".10"/>
+      <stop class="halo" offset="1" stop-opacity="0"/>
+    </radialGradient>
+    <clipPath id="clip"><rect width="1200" height="300" rx="16"/></clipPath>
+  </defs>
+
+  <rect class="card" x=".5" y=".5" width="1199" height="299" rx="16"/>
+
+  <g clip-path="url(#clip)">
+    <rect x="700" width="500" height="300" fill="url(#glow)"/>
+    <rect x="900" y="38" width="224" height="224" fill="url(#board)" mask="url(#dissolve)"/>
+  </g>
+
+  <!-- last-move highlights: from a1, to g8 -->
+  <rect class="gold" x="900" y="234" width="28" height="28" opacity=".14"/>
+  <rect class="gold" x="1068" y="38" width="28" height="28" opacity=".14"/>
+
+  <!-- knight route a1 c2 e3 f5 h6 g8, each move drawn as an L-shaped trace -->
+  <polyline class="trace" stroke-width="1.5" opacity=".35" points="914,248 970,248 970,220 1026,220 1026,192 1026,136 1054,136 1110,136 1110,108 1110,52 1082,52"/>
+  <polyline class="trace flow" stroke-width="2.5" points="914,248 970,248 970,220 1026,220 1026,192 1026,136 1054,136 1110,136 1110,108 1110,52 1082,52"/>
+
+  <g class="muted">
+    <circle cx="970" cy="220" r="3"/>
+    <circle cx="1026" cy="192" r="3"/>
+    <circle cx="1054" cy="136" r="3"/>
+    <circle cx="1110" cy="108" r="3"/>
+  </g>
+  <circle class="gold" cx="1082" cy="52" r="4"/>
+  <circle class="ping" cx="1082" cy="52" r="4" fill="none" stroke="#9a6700" stroke-width="1.5"/>
+  <text class="gold glyph" x="914" y="256" font-size="22" text-anchor="middle">&#9822;</text>
+
+  <!-- copy -->
+  <line class="rule" x1="64" y1="91" x2="88" y2="91"/>
+  <text class="gold mono" x="100" y="96" font-size="13" letter-spacing="3">KUBERNETES · SYSTEM DESIGN · MLOPS · CHESS</text>
+  <text class="ink serif" x="62" y="168" font-size="68">Nawal Sultan</text>
+  <text class="muted" x="64" y="210" font-size="20">I build the platforms that ship software and serve models.</text>
+  <text class="muted mono" x="64" y="250" font-size="14">Virginia, USA  ·  IEngineering</text>
+</svg>

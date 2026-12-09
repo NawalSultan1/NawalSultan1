@@ -27,6 +27,8 @@ status:
       status: "True"  # kubernetes, system design, mlops, or a game of chess
 ```
 
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/divider-dark.svg"><img alt="" src="assets/divider-light.svg" width="100%"></picture>
+
 ### Selected work
 
 <table>
@@ -76,12 +78,16 @@ A web app to build and analyze system designs, so the dataflow and architecture 
 </tr>
 </table>
 
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/divider-dark.svg"><img alt="" src="assets/divider-light.svg" width="100%"></picture>
+
 ### Toolbox
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=kubernetes%2Cdocker%2Cterraform%2Cansible%2Caws%2Cgithubactions%2Clinux%2Cnginx%2Cbash%2Cpython%2Cflask%2Cnodejs%2Cts%2Creact%2Cnextjs&perline=8&theme=dark">
   <img alt="Kubernetes, Docker, Terraform, Ansible, AWS, GitHub Actions, Linux, Nginx, Bash, Python, Flask, Node.js, TypeScript, React, Next.js" src="https://skillicons.dev/icons?i=kubernetes%2Cdocker%2Cterraform%2Cansible%2Caws%2Cgithubactions%2Clinux%2Cnginx%2Cbash%2Cpython%2Cflask%2Cnodejs%2Cts%2Creact%2Cnextjs&perline=8&theme=light">
 </picture>
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/divider-dark.svg"><img alt="" src="assets/divider-light.svg" width="100%"></picture>
 
 ### Off the clock
 

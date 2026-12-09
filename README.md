@@ -79,8 +79,8 @@ A web app to build and analyze system designs, so the dataflow and architecture 
 ### Toolbox
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=kubernetes,docker,terraform,ansible,aws,githubactions,linux,nginx,bash,python,flask,nodejs,ts,react,nextjs&perline=8&theme=dark">
-  <img alt="Kubernetes, Docker, Terraform, Ansible, AWS, GitHub Actions, Linux, Nginx, Bash, Python, Flask, Node.js, TypeScript, React, Next.js" src="https://skillicons.dev/icons?i=kubernetes,docker,terraform,ansible,aws,githubactions,linux,nginx,bash,python,flask,nodejs,ts,react,nextjs&perline=8&theme=light">
+  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=kubernetes%2Cdocker%2Cterraform%2Cansible%2Caws%2Cgithubactions%2Clinux%2Cnginx%2Cbash%2Cpython%2Cflask%2Cnodejs%2Cts%2Creact%2Cnextjs&perline=8&theme=dark">
+  <img alt="Kubernetes, Docker, Terraform, Ansible, AWS, GitHub Actions, Linux, Nginx, Bash, Python, Flask, Node.js, TypeScript, React, Next.js" src="https://skillicons.dev/icons?i=kubernetes%2Cdocker%2Cterraform%2Cansible%2Caws%2Cgithubactions%2Clinux%2Cnginx%2Cbash%2Cpython%2Cflask%2Cnodejs%2Cts%2Creact%2Cnextjs&perline=8&theme=light">
 </picture>
 
 ### Off the clock

@@ -5,27 +5,33 @@
 
 <br>
 
-```yaml
-apiVersion: people/v1
-kind: Engineer
-metadata:
-  name: nawal-sultan
-  labels:
-    location: virginia-usa
-    org: iengineering
-spec:
-  focus:
-    - kubernetes      # clusters, workloads, CKAD track
-    - system-design   # seeing the dataflow before writing the code
-    - mlops           # serving models with NVIDIA Triton
-  stack: [aws, terraform, ansible, github-actions, docker, python, typescript]
-  offHours: chess
-status:
-  phase: Running
-  conditions:
-    - type: OpenToConversations
-      status: "True"  # kubernetes, system design, mlops, or a game of chess
-```
+> **Platform & MLOps engineer** based in Virginia — I make deployment boring on purpose. Clusters that heal themselves, pipelines that ship without me, model servers that just answer. I'd rather see the whole system before I build it, which is the same instinct that keeps me a few moves ahead on the board.
+
+<table>
+<tr>
+<td width="33%" valign="top">
+
+<sub>PLATFORMS</sub>
+
+**Kubernetes** — shipping and scaling real workloads, on the CKAD track.
+
+</td>
+<td width="33%" valign="top">
+
+<sub>SYSTEMS</sub>
+
+**System design** — the dataflow and the trade-offs, mapped before the code.
+
+</td>
+<td width="33%" valign="top">
+
+<sub>MODELS</sub>
+
+**MLOps** — serving models in production with NVIDIA Triton.
+
+</td>
+</tr>
+</table>
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/divider-dark.svg"><img alt="" src="assets/divider-light.svg" width="100%"></picture>
 

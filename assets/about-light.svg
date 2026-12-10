@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="150" viewBox="0 0 1200 150" role="img" aria-labelledby="t d">
+  <title id="t">Focus</title>
+  <desc id="d">Kubernetes platforms, system design and MLOps, strung along a flowing dataflow that a knight follows to its next move.</desc>
+  <style>
+    text{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","Noto Sans",Helvetica,Arial,sans-serif}
+    .serif{font-family:Georgia,"Times New Roman","DejaVu Serif",serif}
+    .mono{font-family:ui-monospace,SFMono-Regular,"SF Mono",Menlo,Consolas,"Liberation Mono",monospace}
+    .glyph{font-family:"Segoe UI Symbol","Apple Symbols","DejaVu Sans","Noto Sans Symbols 2",serif}
+    .ink{fill:#1f2328}
+    .muted{fill:#59636e}
+    .gold{fill:#9a6700}
+    /* dashoffset 250 = 10x the 25 period, so the packets loop seamlessly */
+    .flow{stroke-dasharray:3 22;animation:flow 3s linear infinite}
+    @keyframes flow{to{stroke-dashoffset:-250}}
+    .ping{transform-box:fill-box;transform-origin:center;animation:ping 2.6s ease-out infinite}
+    @keyframes ping{from{transform:scale(1);opacity:.7}to{transform:scale(4);opacity:0}}
+    .rise{animation:rise 5s ease-in-out infinite}
+    @keyframes rise{0%,100%{transform:translateY(0)}50%{transform:translateY(-4px)}}
+    @media (prefers-reduced-motion:reduce){.flow,.ping,.rise{animation:none}}
+  </style>
+  <defs>
+    <filter id="blur" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="55"/></filter>
+    <filter id="glow" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="2.5" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+
+  <!-- drifting aurora, bleeding into the page -->
+  <circle cx="300" cy="30" r="120" fill="#9a6700" opacity=".10" filter="url(#blur)">
+    <animateTransform attributeName="transform" type="translate" values="0 0;120 20;0 0" dur="17s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="900" cy="140" r="130" fill="#0969da" opacity=".10" filter="url(#blur)">
+    <animateTransform attributeName="transform" type="translate" values="0 0;-120 -20;0 0" dur="20s" repeatCount="indefinite"/>
+  </circle>
+
+  <!-- the dataflow curving through the three pillars -->
+  <path fill="none" stroke="#d0d7de" stroke-width="1.5" opacity=".9" d="M70,84 C180,84 210,70 300,70 C420,70 480,98 600,98 C720,98 780,70 900,70 C1020,70 1050,84 1130,84"/>
+  <path fill="none" class="flow" stroke="#9a6700" stroke-width="2.5" stroke-linecap="round" filter="url(#glow)" d="M70,84 C180,84 210,70 300,70 C420,70 480,98 600,98 C720,98 780,70 900,70 C1020,70 1050,84 1130,84"/>
+
+  <!-- pillars -->
+  <g text-anchor="middle">
+    <circle class="gold" cx="300" cy="70" r="4.5" filter="url(#glow)"/>
+    <text class="mono gold" x="300" y="50" font-size="12" letter-spacing="2">PLATFORMS</text>
+    <text class="serif ink" x="300" y="102" font-size="20">Kubernetes</text>
+
+    <circle class="gold" cx="600" cy="98" r="4.5" filter="url(#glow)"/>
+    <text class="mono gold" x="600" y="78" font-size="12" letter-spacing="2">SYSTEMS</text>
+    <text class="serif ink" x="600" y="130" font-size="20">System design</text>
+
+    <circle class="gold" cx="900" cy="70" r="4.5" filter="url(#glow)"/>
+    <text class="mono gold" x="900" y="50" font-size="12" letter-spacing="2">MODELS</text>
+    <text class="serif ink" x="900" y="102" font-size="20">MLOps</text>
+  </g>
+
+  <!-- the next move -->
+  <circle class="gold" cx="1130" cy="84" r="4.5" filter="url(#glow)"/>
+  <circle class="ping" cx="1130" cy="84" r="4.5" fill="none" stroke="#9a6700" stroke-width="1.5"/>
+  <g class="rise"><text class="gold glyph" x="1130" y="66" font-size="22" text-anchor="middle" filter="url(#glow)">&#9822;</text></g>
+</svg>

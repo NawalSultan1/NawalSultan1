@@ -5,84 +5,31 @@
 
 <br>
 
-> **Platform & MLOps engineer** based in Virginia — I make deployment boring on purpose. Clusters that heal themselves, pipelines that ship without me, model servers that just answer. I'd rather see the whole system before I build it, which is the same instinct that keeps me a few moves ahead on the board.
+<p align="center">
+  Platform &amp; MLOps engineer in Virginia. I make deployment <b>boring on purpose</b> —<br>
+  clusters that heal, pipelines that ship themselves, and models that just answer.
+</p>
 
-<table>
-<tr>
-<td width="33%" valign="top">
-
-<sub>PLATFORMS</sub>
-
-**Kubernetes** — shipping and scaling real workloads, on the CKAD track.
-
-</td>
-<td width="33%" valign="top">
-
-<sub>SYSTEMS</sub>
-
-**System design** — the dataflow and the trade-offs, mapped before the code.
-
-</td>
-<td width="33%" valign="top">
-
-<sub>MODELS</sub>
-
-**MLOps** — serving models in production with NVIDIA Triton.
-
-</td>
-</tr>
-</table>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/about-dark.svg">
+  <img alt="Focus — Kubernetes platforms, system design and MLOps, strung along a flowing dataflow." src="assets/about-light.svg" width="100%">
+</picture>
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/divider-dark.svg"><img alt="" src="assets/divider-light.svg" width="100%"></picture>
 
 ### Selected work
 
-<table>
-<tr>
-<td width="50%" valign="top">
+&#9830;&nbsp;&nbsp;**[Zero-Downtime Deployment Pipeline](https://github.com/NawalSultan1/Automated-Zero-Downtime-Deployment-Pipeline)** &nbsp;<sub>· infra as code</sub><br>
+Terraform provisions the AWS network, load balancer, ECR and ECS; Ansible rolls out Nginx releases across dev and prod. &nbsp; <sub>`terraform` `aws` `ansible` `nginx`</sub>
 
-<sub>INFRASTRUCTURE AS CODE</sub>
+&#9830;&nbsp;&nbsp;**[Ephemeral PR Environments](https://github.com/NawalSultan1/Ephemeral-PR-Environments)** &nbsp;<sub>· kubernetes</sub><br>
+A preview environment for every pull request — spun up on Kubernetes by GitHub Actions, torn down when the PR closes. &nbsp; <sub>`kubernetes` `github-actions` `docker` `python`</sub>
 
-**[Zero-Downtime Deployment Pipeline](https://github.com/NawalSultan1/Automated-Zero-Downtime-Deployment-Pipeline)**<br>
-Terraform provisions the AWS network, load balancer, ECR and ECS; Ansible rolls out Nginx releases across separate dev and prod environments.
+&#9830;&nbsp;&nbsp;**[Triton Catalyst](https://github.com/NawalSultan1/Triton_Catalyst)** · **[LifeLens](https://github.com/NawalSultan1/LifeLens)** &nbsp;<sub>· mlops</sub><br>
+Serving ONNX models with NVIDIA Triton, and running a float16 TensorFlow Lite model on-device in a React Native camera app. &nbsp; <sub>`triton` `onnx` `tflite` `react-native`</sub>
 
-<sub>`terraform` `aws` `ansible` `nginx`</sub>
-
-</td>
-<td width="50%" valign="top">
-
-<sub>KUBERNETES</sub>
-
-**[Ephemeral PR Environments](https://github.com/NawalSultan1/Ephemeral-PR-Environments)**<br>
-A preview environment for every pull request, deployed to Kubernetes by GitHub Actions and torn down when the PR closes.
-
-<sub>`kubernetes` `github-actions` `docker` `python`</sub>
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-<sub>MLOPS</sub>
-
-**[Triton Catalyst](https://github.com/NawalSultan1/Triton_Catalyst)** · **[LifeLens](https://github.com/NawalSultan1/LifeLens)**<br>
-Serving ONNX models with NVIDIA Triton Inference Server, and running a float16 TensorFlow Lite model on-device in a React Native camera app.
-
-<sub>`triton` `onnx` `tflite` `react-native`</sub>
-
-</td>
-<td width="50%" valign="top">
-
-<sub>SYSTEM DESIGN</sub>
-
-**[SystemDesignBuilder](https://github.com/NawalSultan1/SystemDesignBuilder)**<br>
-A web app to build and analyze system designs, so the dataflow and architecture are visible before anything is built.
-
-<sub>`next.js` `typescript`</sub>
-
-</td>
-</tr>
-</table>
+&#9830;&nbsp;&nbsp;**[SystemDesignBuilder](https://github.com/NawalSultan1/SystemDesignBuilder)** &nbsp;<sub>· system design</sub><br>
+Build and analyze system designs, so the dataflow and architecture are visible before anything gets built. &nbsp; <sub>`next.js` `typescript`</sub>
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/divider-dark.svg"><img alt="" src="assets/divider-light.svg" width="100%"></picture>
 
